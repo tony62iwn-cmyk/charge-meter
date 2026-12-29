@@ -1,5 +1,7 @@
 # Charge Meter
 
+![Charging AOD preview](aod-preview.png)
+
 Simple Android app to check charging speed live.
 
 ## Download
