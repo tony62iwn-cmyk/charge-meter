@@ -6,7 +6,7 @@ Simple Android app to check charging speed live.
 
 ## Download
 
-Download `charge-meter-v3.6-aod.apk` from Releases and install it.
+Download the latest APK from Releases and install it.
 
 ## What it shows
 
@@ -15,12 +15,17 @@ Download `charge-meter-v3.6-aod.apk` from Releases and install it.
 - Next 1% filling bar
 - Cable test for comparing cables and adapters
 - Charging history and sessions
-- Charging AOD: small devil image, fancy small clock, red battery percent and bar
 
-## AOD
+## Charging AOD
 
-Open the app, tap **AOD** in the top bar while charging.
-Tap the AOD screen to exit. Long press to turn auto AOD off.
+- Small devil image on top, fancy small clock, red battery percent and bar
+- Tap the AOD screen: smooth Nothing-style dot ripple spreads over the full screen
+- Ripple colour changes on every tap
+- Tap 3 times fast on AOD to exit
+- Hold 5 seconds on AOD to exit, small black circle with red ring
+- Tap 3 times fast on the app home screen to open AOD
+
+Open the app, tap **AOD** in the top bar while charging, or triple-tap the home screen.
 
 ## Note
 
