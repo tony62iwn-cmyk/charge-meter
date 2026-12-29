@@ -24,6 +24,8 @@ Download the latest APK from Releases and install it.
 - Tap 3 times fast on AOD to exit
 - Hold 5 seconds on AOD to exit, small black circle with red ring
 - Tap 3 times fast on the app home screen to open AOD
+- Cable plug in AOD: same ripple, one time
+- AOD does not exit by itself on plug or unplug
 
 Open the app, tap **AOD** in the top bar while charging, or triple-tap the home screen.
 
